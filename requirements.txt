@@ -1,0 +1,5 @@
+psutil
+customtkinter
+wmi
+GPUtil
+setuptools
